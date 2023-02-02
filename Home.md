@@ -41,5 +41,9 @@ https://developer.android.com/topic/performance/vitals/crash?hl=zh-cn
 
        emulator -avd [your-avd-image] -netdelay 20000 -netspeed gsm
 
+     （3）空指针
+
+        使用 [@Nullable](https://developer.android.com/reference/androidx/annotation/Nullable?hl=zh-cn) 和 [@NonNull](https://developer.android.com/reference/androidx/annotation/NonNull?hl=zh-cn) 标注方法的参数
+
       
 
